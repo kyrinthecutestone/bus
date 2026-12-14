@@ -1,0 +1,56 @@
+newmtl Exterior_Livery
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+d 1.000000
+illum 2
+map_Kd bus_net_cutout.png
+map_d bus_net_cutout.png
+
+newmtl Interior_Walls
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+d 1.000000
+illum 2
+map_Kd bus_net_interior.png
+map_d bus_net_interior.png
+
+newmtl Seats
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+d 1.000000
+illum 2
+map_Kd tex_seats.png
+map_d tex_seats.png
+
+newmtl Grab_Poles
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+d 1.000000
+illum 2
+map_Kd tex_poles.png
+map_d tex_poles.png
+
+newmtl Cab_Perspex
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+d 0.320000
+illum 2
+map_Kd tex_perspex.png
+map_d tex_perspex.png
+
+newmtl Floor_Dash
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+d 1.000000
+illum 2
+map_Kd tex_floor.png
+map_d tex_floor.png
+
+newmtl Ceiling_Trim
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+d 1.000000
+illum 2
+map_Kd tex_trim.png
+map_d tex_trim.png
+
